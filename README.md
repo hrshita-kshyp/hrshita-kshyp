@@ -1,87 +1,33 @@
-<div align="center">
+# hey, i'm harshita
 
-# Hey, I'm Harshita 👋
+i build software, lately mostly llm agents. the fun part for me is making them stop before they do something dumb.
 
-**Full-stack developer · building Ranuvo · shipping practical SaaS products**
+```console
+$ applywise check
+✓ name, email, phone
+✓ notice period
+✗ "why do you want to join acme?" still says "globex"
+✗ resume_final_FINAL_v3.pdf is not your latest resume
+→ fix 2 things before you hit submit
 
-[![Portfolio](https://img.shields.io/badge/hrshita.online-000?style=flat-square&logo=vercel&logoColor=white)](https://hrshita.online)
-[![Ranuvo](https://img.shields.io/badge/Ranuvo-000000?style=flat-square&logoColor=white)](https://www.ranuvo.tech/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshita-kshyp/)
-
-</div>
-
----
-
-### `$ whoami`
-
-```ts
-const harshita = {
-  role: "Product-minded Full-Stack Developer",
-  experience: "~4 years",
-  stack: ["Angular", "TypeScript", "Node.js", "React", "Next.js", "MongoDB"],
-  work: ["Web apps", "Workflow automation", "API integrations", "AI systems"],
-  building: ["ApplyWise", "Verum", "Vyntra"],
-  openTo: "Full-stack roles and product collaborations",
-};
+$ verum send --lead priya@acme.co
+✓ email verified
+✓ every line in the draft has a source
+✗ priya changed roles 2 weeks ago
+→ holding the email, re-checking tomorrow
 ```
 
----
+### currently working on
 
-### 🛠 Stack
+- [applywise](https://chromewebstore.google.com/detail/dngohakibcdjafnnadfnnmabkjomgohb), a chrome extension that fills job application forms and catches mistakes before you submit
+- [verum](https://github.com/hrshita-kshyp/verum), an outreach agent side project
+- [vyntra](https://github.com/hrshita-kshyp/Vyntra), messing around with wearable health data
+- [ranuvo](https://ranuvo.tech), where i build software for businesses
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+### usually working with
 
----
+typescript, angular, react, next.js, node, python, mongodb, supabase
 
-### 🚀 Building at [Ranuvo](https://www.ranuvo.tech/)
+### elsewhere
 
-| Product | What it does | Status |
-| --- | --- | --- |
-| **[ApplyWise](https://applywise.ranuvo.tech)** | A private job application copilot that remembers approved answers, fills repetitive ATS forms, and keeps the candidate in control. | Private beta |
-| **[Verum](https://verum-pied.vercel.app/)** | An evidence-first outreach agent that researches, verifies, and sends only what it can prove. | Proving live |
-| **[Vyntra](https://vyntra.ranuvo.tech)** | Predictive health intelligence that turns wearable and biometric data into trends worth acting on. | Live preview |
-
-Ranuvo builds practical software, workflow automation, API integrations, and AI-powered systems around real business processes.
-
----
-
-### 💼 What I've Shipped
-
-**Enterprise Web Apps** — Angular dashboards with dynamic data flows, inline CRUD, toggle-based admin panels, and complex multi-dropdown logic, wired to Node.js and MongoDB backends.
-
-**Android App** *(freelance)* — A Flutter caller ID app using a multi-tenant SaaS architecture with third-party accounting API integration for a Canadian client.
-
-**Headless eCommerce Site** *(freelance)* — A WordPress and Next.js rebuild covering proposal, architecture, and solo delivery.
-
-**Freelance Tracker Dashboard** — A React app for managing project pipelines, milestones, and payment tracking.
-
----
-
-### 📊 GitHub Activity
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=hrshita-kshyp&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
-
-</div>
-
----
-
-### 📬 Reach Me
-
-- Portfolio: [hrshita.online](https://hrshita.online)
-- Studio: [ranuvo.tech](https://www.ranuvo.tech/)
-- LinkedIn: [harshita-kshyp](https://www.linkedin.com/in/harshita-kshyp/)
-
-<div align="center">
-<sub>Building in public · shipping in phases · solving practical problems</sub>
-</div>
+[hrshita.online](https://hrshita.online) · [x](https://x.com/hrshita_kshyp) · [linkedin](https://www.linkedin.com/in/harshita-kshyp)
